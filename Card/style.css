@@ -1,0 +1,20 @@
+body{
+
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card{
+    display: flex;
+    padding: 20px;
+    width: 500px;
+    margin: 0px auto;
+    text-align: center;
+    justify-content:space-around;
+    background-color:#bbc7a4 ;
+    color: #2b2839;
+    border-bottom: 5px solid #2c363f;
+}
+.wallpaper{
+    width: 200px;
+}
+
